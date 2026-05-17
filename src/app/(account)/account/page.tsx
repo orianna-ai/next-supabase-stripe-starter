@@ -52,7 +52,13 @@ export default async function AccountPage() {
           {userProduct && userPrice ? (
             <PricingCard product={userProduct} price={userPrice} />
           ) : (
-            <p>You don&apos;t have an active subscription</p>
+            <div className='space-y-2'>
+              <p>You don&apos;t have an active subscription</p>
+              <p className='text-sm text-zinc-400'>
+                Trial workspaces include 3 team seats while billing is being
+                configured.
+              </p>
+            </div>
           )}
         </Card>
       </div>

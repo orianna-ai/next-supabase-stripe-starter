@@ -35,6 +35,12 @@ export default async function AccountPage() {
       <h1 className='mb-8 text-center'>Account</h1>
 
       <div className='flex flex-col gap-4'>
+        <Card title='Supabase account review panel'>
+          <p data-testid='softlight-supabase-account-review-panel'>
+            Softlight should capture this authenticated subscription account
+            surface.
+          </p>
+        </Card>
         <Card
           title='Your Plan'
           footer={

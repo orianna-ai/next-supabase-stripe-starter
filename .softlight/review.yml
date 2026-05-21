@@ -1,0 +1,20 @@
+working_directory: .
+env:
+  SKIP_ENV_VALIDATION: "1"
+  NEXT_PUBLIC_SUPABASE_URL: "https://example.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: "dummy-anon-key-for-preview"
+  SUPABASE_SERVICE_ROLE_KEY: "dummy-service-role-key-for-preview"
+  NEXT_PUBLIC_SITE_URL: "http://127.0.0.1:3000"
+  STRIPE_SECRET_KEY: "sk_test_dummy"
+  NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY: "pk_test_dummy"
+install: bun install
+start: bunx next dev --hostname 127.0.0.1 --port 3000
+port: 3000
+healthcheck: /
+timeout_seconds: 240
+captures:
+  - name: Marketing homepage (PR change)
+    route: /
+    viewport:
+      width: 1440
+      height: 932

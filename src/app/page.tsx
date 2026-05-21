@@ -8,6 +8,9 @@ import { PricingSection } from '@/features/pricing/components/pricing-section';
 export default async function HomePage() {
   return (
     <div className='flex flex-col gap-8 lg:gap-32'>
+      <div style={{ background: 'linear-gradient(90deg,#6d28d9,#db2777)', color: 'white', padding: '12px 20px', textAlign: 'center', fontWeight: 600 }}>
+        ✨ New in this PR: a friendlier welcome banner — click around the live preview!
+      </div>
       <HeroSection />
       <ExamplesSection />
       <PricingSection />
